@@ -1,0 +1,1 @@
+Projeto pessoal e não oficial, sem vínculo com o IFC · [Repositório](https://github.com/JP-Redes/sigaa-ifc) · [Releases](https://github.com/JP-Redes/sigaa-ifc/releases) · [Discussions](https://github.com/JP-Redes/sigaa-ifc/discussions) · Licença [MIT](https://github.com/JP-Redes/sigaa-ifc/blob/main/LICENSE)
